@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>自主學習</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<h1>自主學習成果</h1>
+<h2>我的學習技能</h2>
+<header>
+    
+    <div id="skill-list"></div>
+    <h2>前端技能</h2>
+    <div id="frontend-skill-list"></div>
+</header>
+
+<section id="quote-section">
+    <h2>今日金句-API實作</h2>
+    <p id="quote-text">載入中...</p>
+    <p id="quote-author"></p>
+    <button id="get-quote-btn">換一句</button>
+</section>
+<h2></h2>
+<section id="guestbook">
+  <h2>雲端留言板-Supabase實作</h2>
+  
+  <!-- 留言表單 -->
+  <form id="message-form">
+    <input type="text" id="user-name" placeholder="你的名字" required />
+    <textarea id="user-content" placeholder="想說的話..." required></textarea>
+    <button type="submit">送出留言</button>
+  </form>
+
+  <!-- 顯示留言清單 -->
+  <div id="message-list">載入留言中...</div>
+</section>
+
+<footer>
+<p>自主學習</p>
+</footer>
+
+<!-- 1. 先載入 Supabase SDK -->
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<!-- 2. 再載入 script.js (放在 body 結束前，確保 DOM 元素都已載入) -->
+<script src="script.js"></script>
+</body>
+</html>
